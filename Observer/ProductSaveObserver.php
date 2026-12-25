@@ -108,7 +108,7 @@ class ProductSaveObserver implements ObserverInterface
             $event = $this->objectManager->create(WebhookEvent::class);
             $event->setId($productId)
                 ->setResource(Constants::WEBHOOK_RESOURCE_PRODUCTS)
-                ->setEVent(Constants::WEBHOOK_EVENT_UPDATE);
+                ->setEvent(Constants::WEBHOOK_EVENT_UPDATE);
             
             $extensionAttributes = null;
             if (method_exists($event, 'getExtensionAttributes')) {
@@ -128,7 +128,7 @@ class ProductSaveObserver implements ObserverInterface
         } catch (\Exception $e) {
             $this->logger->error(
                 sprintf(
-                    '[AfterShip TikTokShop] Faield to update product data on ProductSaveObserver, %s',
+                    '[AfterShip TikTokShop] Failed to update product data on ProductSaveObserver, %s',
                     $e->getMessage()
                 )
             );
