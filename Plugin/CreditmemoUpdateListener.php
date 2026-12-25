@@ -57,7 +57,7 @@ class CreditmemoUpdateListener
             $event = $this->objectManager->create(WebhookEvent::class);
             $event->setId($creditmemoId)
                 ->setResource(Constants::WEBHOOK_RESOURCE_CREDITMEMOS)
-                ->setEVent(Constants::WEBHOOK_EVENT_UPDATE);
+                ->setEvent(Constants::WEBHOOK_EVENT_UPDATE);
             $this->publisher->execute($event);
 
         } catch (\Throwable $e) {

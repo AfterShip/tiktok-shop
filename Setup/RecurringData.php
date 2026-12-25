@@ -68,7 +68,7 @@ class RecurringData implements InstallDataInterface
     }
 
     /**
-     * Isnstall
+     * Install
      *
      * @param ModuleDataSetupInterface $setup
      * @param ModuleContextInterface   $context

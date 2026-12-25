@@ -187,7 +187,7 @@ class SalesOrderUpdateObserver implements ObserverInterface
         } catch (\Exception $e) {
             $this->logger->error(
                 sprintf(
-                    '[AfterShip TikTokShop] Faield to send order webhook on OrderUpdateObserver, %s',
+                    '[AfterShip TikTokShop] Failed to send order webhook on OrderUpdateObserver, %s',
                     $e->getMessage()
                 )
             );

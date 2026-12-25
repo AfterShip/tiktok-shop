@@ -96,7 +96,7 @@ class ProductDeleteObserver implements ObserverInterface
             $event = $this->objectManager->create(WebhookEvent::class);
             $event->setId($productId)
                 ->setResource(Constants::WEBHOOK_RESOURCE_PRODUCTS)
-                ->setEVent(Constants::WEBHOOK_EVENT_DELETE);
+                ->setEvent(Constants::WEBHOOK_EVENT_DELETE);
             $this->publisher->execute($event);
         } catch (\Exception $e) {
             $this->logger->error(

@@ -140,7 +140,7 @@ class WebhookConsumer
 
             }
         } catch (\Exception $e) {
-            $this->logger->info(sprintf("[AfterShip TikTokShop] webhook send failed. error:", $e->getMessage()));
+            $this->logger->info(sprintf("[AfterShip TikTokShop] webhook send failed. error: %s", $e->getMessage()));
         }
     }
 

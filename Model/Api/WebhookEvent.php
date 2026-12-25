@@ -77,7 +77,7 @@ class WebhookEvent extends AbstractExtensibleObject implements WebhookEventInter
     }
 
     /**
-     * SetEVent
+     * SetEvent
      *
      * @param string  $event
      *
